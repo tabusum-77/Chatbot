@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>
+AI Chatbot
+</title>
+
+<link rel="stylesheet"
+href="style.css">
+
+</head>
+
+<body>
+
+<div class="chat-container">
+
+<h1>
+Cloud AI Chatbot
+</h1>
+
+<p class="subtitle">
+Simple Customer Support Bot
+</p>
+
+<div id="chatbox"></div>
+
+<input type="text"
+id="userInput"
+placeholder="Type Message">
+
+<button onclick="sendMessage()">
+Send
+</button>
+
+</div>
+<script type="module">
+
+    import { initializeApp }
+    from "https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js";
+    
+    import {
+    getFirestore,
+    collection,
+    addDoc
+    }
+    from "https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js";
+    
+    const firebaseConfig = {
+    
+  apiKey: "AIzaSyAQOLYenBtJeej8Z4nF3K6XB7r2Y8nw0a8",
+  authDomain: "codealphadataredundancy.firebaseapp.com",
+  projectId: "codealphadataredundancy",
+  storageBucket: "codealphadataredundancy.firebasestorage.app",
+  messagingSenderId: "961522407361",
+  appId: "1:961522407361:web:5c337e26249919926f4140"
+};
+    
+    const app =
+    initializeApp(firebaseConfig);
+    
+    const db =
+    getFirestore(app);
+    
+    window.db = db;
+    window.collection = collection;
+    window.addDoc = addDoc;
+    
+    </script>
+    
+    <script src="script.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
